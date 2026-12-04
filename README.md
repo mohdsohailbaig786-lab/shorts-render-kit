@@ -92,3 +92,5 @@ New-page media total: 15750167 bytes. Including the self-contained HTML/font: 15
 
 ### Verification limits
 Narration decoding/playback, all seven video decoders, Urdu font, preview, editing and timing storage are checked separately from recording. Actual canvas recording/export cannot be tested in the task browser, whose privacy guard blocks captureStream. Chrome Android and Windows use feature-detected codecs, but a successful final export on the owner’s device is not yet confirmed.
+
+Final visual-verification caveat: task-browser screenshots showed black regions over the canvas, including an independent simple drawing test. A saved preview screenshot shows part of the stock footage and Urdu caption, but the complete canvas composition was not visually confirmed. The unsaved DOM-preview experiment was discarded; deployed HTML keeps the original canvas pipeline. Timing persistence, decoded media and DOM Urdu font rendering passed. A real Chrome Android/Windows export and complete visual review remain for the owner.
